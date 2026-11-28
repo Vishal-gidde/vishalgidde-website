@@ -1,0 +1,396 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f4f0e7">
+  <title>Vishal Gidde | Entrepreneur & Founder</title>
+  <meta name="description" content="The personal website of Vishal Gidde — entrepreneur, founder of Autoinf, and a curious mind driven by creativity and curiosity.">
+  <meta name="author" content="Vishal Gidde">
+  <link rel="canonical" href="https://vishalgidde.site/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Vishal Gidde | Entrepreneur & Founder">
+  <meta property="og:description" content="Driven by creativity and curiosity. Discover the journey, ventures and interests of Vishal Gidde.">
+  <meta property="og:url" content="https://vishalgidde.site/">
+  <meta name="twitter:card" content="summary">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Vishal Gidde",
+    "url": "https://vishalgidde.site/",
+    "jobTitle": "Entrepreneur and Founder",
+    "birthDate": "2000-04-25",
+    "birthPlace": {
+      "@type": "Place",
+      "name": "Karad, Maharashtra, India"
+    },
+    "nationality": {
+      "@type": "Country",
+      "name": "India"
+    },
+    "alumniOf": {
+      "@type": "EducationalOrganization",
+      "name": "Bachelor of Arts in Political Science"
+    },
+    "sameAs": [
+      "https://www.linkedin.com/in/vishal-gidde-1b3767224/",
+      "https://www.instagram.com/v_shall_/",
+      "https://www.youtube.com/@vishalgidde",
+      "https://x.com/spunky_panda__",
+      "https://www.autoinf.in"
+    ]
+  }
+  </script>
+
+  <style>
+    :root {
+      --paper: #f4f0e7;
+      --ink: #252a27;
+      --muted: #77796f;
+      --sage: #718477;
+      --blue: #a9c4c5;
+      --terra: #c18c66;
+      --line: rgba(37,42,39,.16);
+      --serif: "Playfair Display", Georgia, serif;
+      --sans: "DM Sans", Arial, sans-serif;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font-family: var(--sans);
+      line-height: 1.7;
+    }
+    a { color: inherit; text-decoration: none; }
+    .wrap { width: min(1080px, 88%); margin: auto; }
+    .eyebrow {
+      text-transform: uppercase;
+      letter-spacing: .19em;
+      font-size: 10px;
+      font-weight: 700;
+      color: var(--sage);
+    }
+    .serif { font-family: var(--serif); }
+    .topbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 24px 0;
+      border-bottom: 1px solid var(--line);
+    }
+    .brand { font-family: var(--serif); font-size: 21px; font-weight: 700; }
+    .nav { display: flex; gap: 25px; font-size: 12px; color: var(--muted); }
+    .nav a:hover, .social a:hover { color: var(--sage); }
+    .hero {
+      min-height: 610px;
+      display: grid;
+      grid-template-columns: 1.2fr .8fr;
+      align-items: center;
+      gap: 55px;
+      padding: 90px 0 100px;
+    }
+    .hero h1 {
+      font: 500 clamp(55px, 8vw, 100px)/1.03 var(--serif);
+      letter-spacing: -.055em;
+      margin: 20px 0;
+    }
+    .hero h1 em { color: var(--sage); font-weight: 500; }
+    .hero-copy { max-width: 520px; color: var(--muted); font-size: 15px; }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 30px; }
+    .pill {
+      display: inline-block;
+      border: 1px solid var(--ink);
+      border-radius: 40px;
+      padding: 11px 19px;
+      font-size: 12px;
+      transition: .25s ease;
+    }
+    .pill.dark { background: var(--ink); color: var(--paper); }
+    .pill:hover { transform: translateY(-3px); background: var(--sage); color: white; border-color: var(--sage); }
+    .art {
+      min-height: 370px;
+      position: relative;
+      display: grid;
+      place-items: center;
+      overflow: hidden;
+      background: #e5e3d8;
+      border-radius: 48% 48% 8px 8px;
+    }
+    .sun {
+      position: absolute;
+      width: 160px; height: 160px;
+      border-radius: 50%;
+      background: #d5a77f;
+      top: 48px; right: 50px;
+      opacity: .85;
+    }
+    .hill {
+      position: absolute;
+      bottom: -75px;
+      width: 120%;
+      height: 220px;
+      border-radius: 50% 50% 0 0;
+      background: var(--sage);
+      transform: rotate(-9deg);
+    }
+    .hill.second {
+      bottom: -120px; left: -70px;
+      background: #a9c4c5;
+      transform: rotate(10deg);
+    }
+    .art-note {
+      position: absolute;
+      z-index: 2;
+      bottom: 30px; left: 25px;
+      color: #fff;
+      font: italic 19px var(--serif);
+    }
+    section { padding: 85px 0; border-top: 1px solid var(--line); }
+    .section-head { display: grid; grid-template-columns: .6fr 1.4fr; gap: 30px; margin-bottom: 38px; }
+    h2 { font: 500 clamp(34px, 5vw, 54px)/1.13 var(--serif); margin: 0; letter-spacing: -.035em; }
+    .lead { color: var(--muted); max-width: 650px; font-size: 15px; }
+    .about-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 50px; }
+    .about-grid p { color: var(--muted); font-size: 14px; margin-top: 0; }
+    .facts { border-top: 1px solid var(--line); }
+    .fact { display: flex; justify-content: space-between; gap: 15px; padding: 13px 0; border-bottom: 1px solid var(--line); font-size: 12px; }
+    .fact span:first-child { color: var(--muted); }
+    .timeline { border-top: 1px solid var(--line); }
+    .step {
+      display: grid; grid-template-columns: 150px 1fr;
+      gap: 25px; padding: 27px 0; border-bottom: 1px solid var(--line);
+    }
+    .step small { color: var(--sage); text-transform: uppercase; letter-spacing: .12em; font-size: 10px; font-weight: 700; }
+    .step h3 { font: 500 25px var(--serif); margin: 0 0 7px; }
+    .step p { color: var(--muted); font-size: 13px; margin: 0; max-width: 650px; }
+    .venture {
+      display: grid; grid-template-columns: 1fr 1fr;
+      gap: 35px; align-items: center;
+      background: #e9e6dc; padding: 38px;
+      border-radius: 5px;
+    }
+    .venture h3 { font: 600 48px var(--serif); margin: 8px 0; }
+    .venture p { color: var(--muted); font-size: 14px; }
+    .venture-mark {
+      min-height: 210px; display: grid; place-items: center;
+      background: var(--sage); color: white;
+      font: 600 clamp(40px, 7vw, 75px) var(--serif);
+      letter-spacing: -.06em;
+    }
+    .future { margin-top: 20px; border: 1px solid var(--line); padding: 25px; }
+    .future h3 { font: 500 26px var(--serif); margin: 5px 0; }
+    .interests { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 25px; }
+    .interest {
+      border: 1px solid var(--line); border-radius: 30px;
+      padding: 9px 15px; font-size: 12px; color: var(--muted);
+    }
+    .connect {
+      background: var(--ink); color: var(--paper);
+      padding: 65px 7%; border-radius: 5px;
+    }
+    .connect .eyebrow { color: var(--blue); }
+    .connect h2 { max-width: 650px; margin: 14px 0 25px; }
+    .social { display: flex; flex-wrap: wrap; gap: 20px; font-size: 12px; }
+    .social a { color: var(--blue); }
+    footer {
+      padding: 28px 0; display: flex; justify-content: space-between;
+      gap: 15px; color: var(--muted); font-size: 11px;
+    }
+    .reveal { opacity: 0; transform: translateY(22px); transition: opacity .8s ease, transform .8s ease; }
+    .reveal.visible { opacity: 1; transform: translateY(0); }
+    @media (max-width: 700px) {
+      .nav { gap: 12px; font-size: 10px; }
+      .hero { grid-template-columns: 1fr; padding: 65px 0; gap: 35px; }
+      .art { min-height: 280px; }
+      .section-head, .about-grid, .venture { grid-template-columns: 1fr; }
+      section { padding: 60px 0; }
+      .step { grid-template-columns: 1fr; gap: 7px; }
+      .venture { padding: 24px; }
+      footer { flex-direction: column; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; }
+      .reveal { opacity: 1; transform: none; }
+    }
+  </style>
+</head>
+
+<body>
+  <header class="wrap topbar">
+    <a class="brand" href="#">VG.</a>
+    <nav class="nav" aria-label="Main navigation">
+      <a href="#about">About</a>
+      <a href="#journey">Journey</a>
+      <a href="#ventures">Ventures</a>
+      <a href="#connect">Connect</a>
+    </nav>
+  </header>
+
+  <main>
+    <div class="wrap hero">
+      <div class="reveal">
+        <div class="eyebrow">Entrepreneur · Founder · Curious mind</div>
+        <h1>Vishal<br><em>Gidde.</em></h1>
+        <p class="hero-copy">Building ideas at the intersection of creativity, curiosity and automobiles. Exploring the world, learning along the way, and creating something meaningful.</p>
+        <div class="hero-actions">
+          <a class="pill dark" href="#about">Discover my story ↘</a>
+          <a class="pill" href="https://www.autoinf.in" target="_blank" rel="noopener">Explore Autoinf ↗</a>
+        </div>
+      </div>
+      <div class="art reveal" role="img" aria-label="Abstract illustration of a sun setting behind coastal hills">
+        <div class="sun"></div><div class="hill"></div><div class="hill second"></div>
+        <div class="art-note">Always exploring.</div>
+      </div>
+    </div>
+
+    <section id="about">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <div class="eyebrow">01 / About</div>
+          <h2>A curious mind.<br>A journey in progress.</h2>
+        </div>
+        <div class="about-grid reveal">
+          <div>
+            <p>I’m Vishal Gidde, an entrepreneur and the founder of Autoinf, an automotive media venture shaped by a long-standing interest in cars, motorcycles and visual storytelling.</p>
+            <p>My path has moved through hands-on automotive experience, sales, operations and time spent in Delhi. Each chapter has added a different perspective. Today, I’m focused on learning, creating and building with a long-term view.</p>
+            <p>Beyond work, I’m drawn to new places, open landscapes, photography, books, fitness and the simple experience of being present.</p>
+          </div>
+          <div class="facts">
+            <div class="fact"><span>Based between</span><strong>Kolhapur & Mumbai, India</strong></div>
+            <div class="fact"><span>Born</span><strong>25 April 2000</strong></div>
+            <div class="fact"><span>Birthplace</span><strong>Karad, Maharashtra</strong></div>
+            <div class="fact"><span>Roots</span><strong>Atpadi, Sangli</strong></div>
+            <div class="fact"><span>Education</span><strong>BA, Political Science</strong></div>
+            <div class="fact"><span>Nationality</span><strong>Indian</strong></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="journey">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <div class="eyebrow">02 / The journey</div>
+          <h2>Different chapters.<br>One evolving direction.</h2>
+        </div>
+        <div class="timeline reveal">
+          <div class="step">
+            <small>Early interests</small>
+            <div><h3>Automobiles & hands-on learning</h3><p>A lasting fascination with cars and motorcycles grew through practical, hands-on experience and time around mechanical work.</p></div>
+          </div>
+          <div class="step">
+            <small>Professional experience</small>
+            <div><h3>Sales, operations & new perspectives</h3><p>Experiences in credit-card sales, education operations and working in Delhi helped develop an understanding of people, business and execution.</p></div>
+          </div>
+          <div class="step">
+            <small>2024 onwards</small>
+            <div><h3>The idea behind Autoinf</h3><p>An idea taking shape from a passion for automobiles, photography and video editing: making automotive stories and information more engaging.</p></div>
+          </div>
+          <div class="step">
+            <small>Today</small>
+            <div><h3>Building with curiosity</h3><p>Focused on growing Autoinf, developing creative skills and exploring opportunities to build meaningful ventures.</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="ventures">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <div class="eyebrow">03 / Ventures</div>
+          <h2>Ideas worth<br>bringing to life.</h2>
+        </div>
+        <div class="venture reveal">
+          <div>
+            <div class="eyebrow">Current venture · Founder</div>
+            <h3>Autoinf.</h3>
+            <p>An automotive media venture covering cars, motorcycles and the wider world of mobility through videos, reviews, comparisons, launches and stories.</p>
+            <a class="pill dark" href="https://www.autoinf.in" target="_blank" rel="noopener">Visit Autoinf ↗</a>
+          </div>
+          <div class="venture-mark" aria-label="Autoinf">AUTO<span style="color:#d9c6a9">INF</span></div>
+        </div>
+        <div class="future reveal">
+          <div class="eyebrow">Long-term vision · In development</div>
+          <h3>INF — Infinity Media</h3>
+          <p>A future vision for a broader creative media ecosystem across different interests and industries. For now, the focus is on building Autoinf one step at a time.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="beyond">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <div class="eyebrow">04 / Beyond work</div>
+          <h2>Life is bigger<br>than the work.</h2>
+        </div>
+        <p class="lead reveal">I enjoy discovering new places, learning new things and finding inspiration in everyday experiences.</p>
+        <div class="interests reveal">
+          <span class="interest">Automobiles</span>
+          <span class="interest">Motorcycles</span>
+          <span class="interest">Travel & trekking</span>
+          <span class="interest">Mountains & beaches</span>
+          <span class="interest">Photography</span>
+          <span class="interest">Videography</span>
+          <span class="interest">Reading</span>
+          <span class="interest">Music</span>
+          <span class="interest">Coffee</span>
+          <span class="interest">Running & fitness</span>
+          <span class="interest">The outdoors</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="connect">
+      <div class="wrap">
+        <div class="connect reveal">
+          <div class="eyebrow">05 / Connect</div>
+          <h2 class="serif">Good ideas begin with a conversation.</h2>
+          <p style="color:#c7c9c0;max-width:520px;font-size:14px">Follow the journey, explore what I’m building, or connect with me across these platforms.</p>
+          <div class="social">
+            <a href="https://www.linkedin.com/in/vishal-gidde-1b3767224/" target="_blank" rel="noopener">LinkedIn ↗</a>
+            <a href="https://www.instagram.com/v_shall_/" target="_blank" rel="noopener">Instagram ↗</a>
+            <a href="https://www.youtube.com/@vishalgidde" target="_blank" rel="noopener">YouTube ↗</a>
+            <a href="https://x.com/spunky_panda__" target="_blank" rel="noopener">X ↗</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="wrap">
+    <span>© <span id="year"></span> Vishal Gidde. All rights reserved.</span>
+    <span class="serif">Driven by creativity and curiosity.</span>
+    <a href="#">Back to top ↑</a>
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+
+    const items = document.querySelectorAll(".reveal");
+    if ("IntersectionObserver" in window &&
+        !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add("visible");
+            observer.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.12 });
+      items.forEach((item) => observer.observe(item));
+    } else {
+      items.forEach((item) => item.classList.add("visible"));
+    }
+  </script>
+</body>
+  </html>
+  
